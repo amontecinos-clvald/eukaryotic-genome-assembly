@@ -1,0 +1,51 @@
+Assembly	SPAdes	Flye	hifiasm
+# contigs (>= 0 bp)	8	1	1
+# contigs (>= 1000 bp)	8	1	1
+# contigs (>= 5000 bp)	7	1	1
+# contigs (>= 10000 bp)	7	1	1
+# contigs (>= 25000 bp)	7	1	1
+# contigs (>= 50000 bp)	7	1	1
+Total length (>= 0 bp)	1193407	1199377	1199605
+Total length (>= 1000 bp)	1193407	1199377	1199605
+Total length (>= 5000 bp)	1191907	1199377	1199605
+Total length (>= 10000 bp)	1191907	1199377	1199605
+Total length (>= 25000 bp)	1191907	1199377	1199605
+Total length (>= 50000 bp)	1191907	1199377	1199605
+# contigs	8	1	1
+Largest contig	298575	1199377	1199605
+Total length	1193407	1199377	1199605
+Reference length	1200000	1200000	1200000
+GC (%)	49.99	50.00	50.00
+Reference GC (%)	50.00	50.00	50.00
+N50	148654	1199377	1199605
+NG50	148653	1199377	1199605
+N75	148652	1199377	1199605
+NG75	148652	1199377	1199605
+L50	3	1	1
+LG50	4	1	1
+L75	6	1	1
+LG75	6	1	1
+# misassemblies	0	0	0
+# misassembled contigs	0	0	0
+Misassembled contigs length	0	0	0
+# local misassemblies	0	0	0
+# scaffold gap ext. mis.	0	0	0
+# scaffold gap loc. mis.	0	0	0
+# unaligned mis. contigs	0	0	0
+# unaligned contigs	0 + 0 part	0 + 0 part	0 + 0 part
+Unaligned length	0	0	0
+Genome fraction (%)	99.438	99.948	99.967
+Duplication ratio	1.000	1.000	1.000
+# N's per 100 kbp	0.00	0.00	0.00
+# mismatches per 100 kbp	0.00	2.58	0.17
+# indels per 100 kbp	0.00	0.08	0.00
+Largest alignment	298575	1199375	1199605
+Total aligned length	1193407	1199375	1199605
+NA50	148654	1199375	1199605
+NGA50	148653	1199375	1199605
+NA75	148652	1199375	1199605
+NGA75	148652	1199375	1199605
+LA50	3	1	1
+LGA50	4	1	1
+LA75	6	1	1
+LGA75	6	1	1

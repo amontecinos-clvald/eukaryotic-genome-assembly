@@ -1,0 +1,9 @@
+Lineage: eukaryota_odb10
+C:93.3%[S:92.5%,D:0.8%],F:1.2%,M:5.5%,n:255
+238	Complete BUSCOs (C)
+236	Complete and single-copy BUSCOs (S)
+2	Complete and duplicated BUSCOs (D)
+3	Fragmented BUSCOs (F)
+14	Missing BUSCOs (M)
+255	Total BUSCO groups searched
+12157105	Total length

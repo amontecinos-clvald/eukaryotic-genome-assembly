@@ -1,0 +1,19 @@
+{
+  "seed": 731921,
+  "reference_bp": 1200000,
+  "paired_reads": 140000,
+  "short_read_bases": 42000000,
+  "long_reads": {
+    "ont": {
+      "reads": 2998,
+      "bases": 42002776,
+      "substitution_rate": 0.025
+    },
+    "hifi": {
+      "reads": 3005,
+      "bases": 42006726,
+      "substitution_rate": 0.001
+    }
+  },
+  "error_model": "substitutions only; not a platform-calibrated simulator"
+}
